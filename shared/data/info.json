@@ -1,0 +1,143 @@
+{
+  "longitude": -119.7700452,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/All+Weather+Roofing+Company/data=!4m7!3m6!1s0x80945ffe96c49adb:0x6df995bce159901b!8m2!3d36.7345462!4d-119.7700452!16s%2Fg%2F11s5dr3j1t!19sChIJ25rElv5flIARG5BZ4byV-W0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "7924529657802231835",
+  "title": "All Weather Roofing Company",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "3236 E El Monte Way, Fresno, CA 93702",
+  "open_hours": {
+    "Friday": [
+      "7 AM–5 PM"
+    ],
+    "Monday": [
+      "7 AM–5 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "7 AM–5 PM"
+    ],
+    "Tuesday": [
+      "7 AM–5 PM"
+    ],
+    "Wednesday": [
+      "7 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "https://all-weather-roofing-svs.ueniweb.com/",
+  "phone": "",
+  "plus_code": "P6MH+RX Fresno, California",
+  "review_count": 2,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "latitude": 36.7345462,
+  "longtitude": -119.7700452,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGoXFa79BTkybIp0dZQ-W3TbBiwrAJhCA78Hacza8C4h2KTs_5rjsYbq3Leb7Qd-Obu9nPZyoXPXVAmYVR3FigaODhIs4pjTqpOaEp7JTZmuHwSEM88a-Spei4yXltMUky2JIWVH9Ljn_r=w408-h272-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945ffe96c49adb:0x6df995bce159901b",
+  "street_view_url": "",
+  "place_id": "ChIJ25rElv5flIARG5BZ4byV-W0",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "110112040340950348452",
+    "name": "All Weather Roofing Company (Owner)",
+    "link": "https://www.google.com/maps/contrib/110112040340950348452"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "3236 E El Monte Way",
+    "city": "Fresno",
+    "postal_code": "93702",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Becky White",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLDU_2EcPfu9WR3i8TCbKL4d8FPpGkT7GaL_as-6uFQYevg7Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "My landlord had them replace the roof all the workers were very nice and polite.  Roof looks really nice. They even put up with my dog Charlie and anybody who puts up with him is good in my books.\n\nGREAT JOB GUYS",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSclA3VVNnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117464073283870728193/reviews?hl=en-US",
+      "posted_at_unix_micros": 1681924487155600,
+      "updated_at_unix_micros": 1681924487155600,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "My landlord had them replace the roof all the workers were very nice and polite.  Roof looks really nice. They even put up with my dog Charlie and anybody who puts up with him is good in my books.\n\nGREAT JOB GUYS",
+      "text_translated": "",
+      "published_at": "2023-04-19T17:14:47.1556Z"
+    },
+    {
+      "Name": "Ewezuga Stanley",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXxCwGB5sHBVT6LeWm0ZK6cVzN7ZzyhH-82iYimPJNicu8Hc6TurQ=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "They're the best roofing company in California.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3bE9tTEJ3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105911421310498738929/reviews?hl=en-US",
+      "posted_at_unix_micros": 1724259524313774,
+      "updated_at_unix_micros": 1724259524313774,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "They're the best roofing company in California.",
+      "text_translated": "",
+      "published_at": "2024-08-21T16:58:44.313774Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": [
+    "chris_11015@yahoo.com"
+  ],
+  "site_kind": "third_party"
+}
